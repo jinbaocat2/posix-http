@@ -1,0 +1,3 @@
+"F:\Program Files\msys2\ucrt64\bin\cmake.exe" -E rm -f CMakeFiles\posix.dir/objects.a
+"F:\Program Files\msys2\ucrt64\bin\ar.exe" qc CMakeFiles\posix.dir/objects.a @CMakeFiles\posix.dir\objects1.rsp
+"F:\Program Files\msys2\ucrt64\bin\c++.exe" -g -Wl,--whole-archive CMakeFiles\posix.dir/objects.a -Wl,--no-whole-archive -o F:\work\liunxgateway\mlsgateway\gateway-http\posix-http\bin\posix.exe -Wl,--out-implib,F:\work\liunxgateway\mlsgateway\gateway-http\posix-http\bin\libposix.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\posix.dir\linkLibs.rsp

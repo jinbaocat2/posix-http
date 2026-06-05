@@ -1,0 +1,214 @@
+[2026-06-03 10:53:41] HTTP uploader initialized for MES: http://127.0.0.1:9000/mes/deviceData (mode=1)
+[2026-06-03 10:53:41] Database initialized: ./gateway.db
+[2026-06-03 10:53:41] Auth token TTL configured: 28800 seconds
+[2026-06-03 10:53:41] DB retention configured: device_events=30 days upload_records=180 days
+[2026-06-03 10:53:41] Retention cleanup for device_events: retain_days=30 cutoff=2026-05-04T02:53:41.000Z deleted=0
+[2026-06-03 10:53:41] Retention cleanup for upload_records: retain_days=180 cutoff=2025-12-05T02:53:41.000Z deleted=0
+[2026-06-03 10:53:41] Upload queue started
+[2026-06-03 10:53:41] Local backend HTTP API started on port 9000
+[2026-06-03 10:53:41] TCP server started, waiting for connections...
+[2026-06-03 10:54:11] MQTT connection lost: rc=19
+[2026-06-03 11:00:41] HTTP uploader initialized for MES: http://127.0.0.1:9000/mes/deviceData (mode=1)
+[2026-06-03 11:00:41] Database initialized: ./gateway.db
+[2026-06-03 11:00:41] Auth token TTL configured: 28800 seconds
+[2026-06-03 11:00:41] DB retention configured: device_events=30 days upload_records=180 days
+[2026-06-03 11:00:41] Retention cleanup for device_events: retain_days=30 cutoff=2026-05-04T03:00:41.000Z deleted=0
+[2026-06-03 11:00:41] Retention cleanup for upload_records: retain_days=180 cutoff=2025-12-05T03:00:41.000Z deleted=0
+[2026-06-03 11:00:41] Upload queue started
+[2026-06-03 11:00:41] Local backend HTTP API started on port 9000
+[2026-06-03 11:00:41] TCP server started, waiting for connections...
+[2026-06-03 11:01:11] MQTT connection lost: rc=19
+[2026-06-03 11:10:12] HTTP uploader initialized for MES: http://127.0.0.1:9000/mes/deviceData (mode=1)
+[2026-06-03 11:10:12] Database initialized: ./gateway.db
+[2026-06-03 11:10:12] Auth token TTL configured: 28800 seconds
+[2026-06-03 11:10:12] DB retention configured: device_events=30 days upload_records=180 days
+[2026-06-03 11:10:12] Retention cleanup for device_events: retain_days=30 cutoff=2026-05-04T03:10:12.000Z deleted=0
+[2026-06-03 11:10:12] Retention cleanup for upload_records: retain_days=180 cutoff=2025-12-05T03:10:12.000Z deleted=0
+[2026-06-03 11:10:12] Upload queue started
+[2026-06-03 11:10:12] Local backend HTTP API started on port 9000
+[2026-06-03 11:10:12] TCP server started, waiting for connections...
+[2026-06-03 11:10:50] HTTP uploader initialized for MES: http://127.0.0.1:9000/mes/deviceData (mode=1)
+[2026-06-03 11:10:50] Database initialized: ./gateway.db
+[2026-06-03 11:10:50] Auth token TTL configured: 28800 seconds
+[2026-06-03 11:10:50] DB retention configured: device_events=30 days upload_records=180 days
+[2026-06-03 11:10:50] Retention cleanup for device_events: retain_days=30 cutoff=2026-05-04T03:10:50.000Z deleted=0
+[2026-06-03 11:10:50] Retention cleanup for upload_records: retain_days=180 cutoff=2025-12-05T03:10:50.000Z deleted=0
+[2026-06-03 11:10:50] Upload queue started
+[2026-06-03 11:10:50] Local backend HTTP API started on port 9000
+[2026-06-03 11:10:50] TCP server started, waiting for connections...
+[2026-06-03 11:11:20] MQTT connection lost: rc=19
+[2026-06-03 11:20:00] HTTP uploader initialized for MES: http://127.0.0.1:9000/mes/deviceData (mode=1)
+[2026-06-03 11:20:00] Database initialized: ./gateway.db
+[2026-06-03 11:20:00] Auth token TTL configured: 28800 seconds
+[2026-06-03 11:20:00] DB retention configured: device_events=30 days upload_records=180 days
+[2026-06-03 11:20:00] Retention cleanup for device_events: retain_days=30 cutoff=2026-05-04T03:20:00.000Z deleted=0
+[2026-06-03 11:20:00] Retention cleanup for upload_records: retain_days=180 cutoff=2025-12-05T03:20:00.000Z deleted=0
+[2026-06-03 11:20:00] Upload queue started
+[2026-06-03 11:20:00] Local backend HTTP API started on port 9000
+[2026-06-03 11:20:00] TCP server started, waiting for connections...
+[2026-06-03 11:20:30] MQTT connection lost: rc=19
+[2026-06-03 14:23:25] HTTP uploader initialized for MES: http://127.0.0.1:9000/mes/deviceData (mode=1)
+[2026-06-03 14:23:25] Database initialized: ./gateway.db
+[2026-06-03 14:23:25] Auth token TTL configured: 28800 seconds
+[2026-06-03 14:23:25] DB retention configured: device_events=30 days upload_records=180 days
+[2026-06-03 14:23:25] Retention cleanup for device_events: retain_days=30 cutoff=2026-05-04T14:23:25+08:00 deleted=0
+[2026-06-03 14:23:25] Retention cleanup for upload_records: retain_days=180 cutoff=2025-12-05T14:23:25+08:00 deleted=0
+[2026-06-03 14:23:25] Upload queue started
+[2026-06-03 14:23:25] Local backend HTTP API started on port 9000
+[2026-06-03 14:23:25] TCP server started, waiting for connections...
+[2026-06-03 14:23:55] MQTT connection lost: rc=19
+[2026-06-03 14:25:17] Client connected from 127.0.0.1:64928
+[2026-06-03 14:25:17] No enabled device_metadata bindIp matched client endpoint=127.0.0.1:64928 ip=127.0.0.1
+[2026-06-03 14:25:17] Connection closed from 127.0.0.1:64928
+[2026-06-03 14:25:22] Client connected from 127.0.0.1:50499
+[2026-06-03 14:25:22] No enabled device_metadata bindIp matched client endpoint=127.0.0.1:50499 ip=127.0.0.1
+[2026-06-03 14:25:22] Connection closed from 127.0.0.1:50499
+[2026-06-03 14:25:27] Client connected from 127.0.0.1:64300
+[2026-06-03 14:25:27] No enabled device_metadata bindIp matched client endpoint=127.0.0.1:64300 ip=127.0.0.1
+[2026-06-03 14:25:27] Connection closed from 127.0.0.1:64300
+[2026-06-03 14:25:32] Client connected from 127.0.0.1:59452
+[2026-06-03 14:25:32] No enabled device_metadata bindIp matched client endpoint=127.0.0.1:59452 ip=127.0.0.1
+[2026-06-03 14:25:32] Connection closed from 127.0.0.1:59452
+[2026-06-03 14:25:37] Client connected from 127.0.0.1:53929
+[2026-06-03 14:25:37] No enabled device_metadata bindIp matched client endpoint=127.0.0.1:53929 ip=127.0.0.1
+[2026-06-03 14:25:37] Connection closed from 127.0.0.1:53929
+[2026-06-03 14:26:06] Client connected from 127.0.0.1:64539
+[2026-06-03 14:26:06] No enabled device_metadata bindIp matched client endpoint=127.0.0.1:64539 ip=127.0.0.1
+[2026-06-03 14:26:06] Connection closed from 127.0.0.1:64539
+[2026-06-03 14:26:11] Client connected from 127.0.0.1:64566
+[2026-06-03 14:26:11] No enabled device_metadata bindIp matched client endpoint=127.0.0.1:64566 ip=127.0.0.1
+[2026-06-03 14:26:11] Connection closed from 127.0.0.1:64566
+[2026-06-03 14:26:30] Client connected from 127.0.0.1:50011
+[2026-06-03 14:26:30] Connected bindIp '127.0.0.1:50011' matched by endpoint mapped to deviceCode 220 deviceId='HT-AUTO-240' deviceType='HardnessTester'
+[2026-06-03 14:26:30] Connection closed from 127.0.0.1:50011
+[2026-06-03 14:26:30] HTTP upload success: status=200 cost=7ms truncated=0 body={"code":0,"message":"ok","data":{"seq":80,"duplicate":false,"missingDetected":false,"missingSeqList":[]}}
+[2026-06-03 14:26:30] upload_queue: upload success for device 220
+[2026-06-03 14:26:46] Client connected from 127.0.0.1:50012
+[2026-06-03 14:26:46] Connected bindIp '127.0.0.1:50012' matched by endpoint mapped to deviceCode 221 deviceId='TQ-AUTO-241' deviceType='TorqueTester'
+[2026-06-03 14:26:46] Connection closed from 127.0.0.1:50012
+[2026-06-03 14:26:46] HTTP upload success: status=200 cost=0ms truncated=0 body={"code":0,"message":"ok","data":{"seq":1,"duplicate":false,"missingDetected":false,"missingSeqList":[]}}
+[2026-06-03 14:26:46] upload_queue: upload success for device 221
+[2026-06-03 14:37:01] Client connected from 127.0.0.1:50011
+[2026-06-03 14:37:01] Connected bindIp '127.0.0.1:50011' matched by endpoint mapped to deviceCode 220 deviceId='HT-AUTO-240' deviceType='HardnessTester'
+[2026-06-03 14:37:01] Connection closed from 127.0.0.1:50011
+[2026-06-03 14:37:01] HTTP upload success: status=200 cost=0ms truncated=0 body={"code":0,"message":"ok","data":{"seq":81,"duplicate":false,"missingDetected":false,"missingSeqList":[]}}
+[2026-06-03 14:37:01] upload_queue: upload success for device 220
+[2026-06-03 14:38:54] Client connected from 127.0.0.1:56812
+[2026-06-03 14:38:54] No enabled device_metadata bindIp matched client endpoint=127.0.0.1:56812 ip=127.0.0.1
+[2026-06-03 14:38:54] Connection closed from 127.0.0.1:56812
+[2026-06-03 14:38:59] Client connected from 127.0.0.1:56829
+[2026-06-03 14:38:59] No enabled device_metadata bindIp matched client endpoint=127.0.0.1:56829 ip=127.0.0.1
+[2026-06-03 14:38:59] Connection closed from 127.0.0.1:56829
+[2026-06-03 14:39:04] Client connected from 127.0.0.1:53477
+[2026-06-03 14:39:04] No enabled device_metadata bindIp matched client endpoint=127.0.0.1:53477 ip=127.0.0.1
+[2026-06-03 14:39:04] Connection closed from 127.0.0.1:53477
+[2026-06-03 14:39:09] Client connected from 127.0.0.1:53489
+[2026-06-03 14:39:09] No enabled device_metadata bindIp matched client endpoint=127.0.0.1:53489 ip=127.0.0.1
+[2026-06-03 14:39:09] Connection closed from 127.0.0.1:53489
+[2026-06-03 14:39:14] Client connected from 127.0.0.1:64997
+[2026-06-03 14:39:14] No enabled device_metadata bindIp matched client endpoint=127.0.0.1:64997 ip=127.0.0.1
+[2026-06-03 14:39:14] Connection closed from 127.0.0.1:64997
+[2026-06-03 14:39:31] Client connected from 127.0.0.1:51034
+[2026-06-03 14:39:31] No enabled device_metadata bindIp matched client endpoint=127.0.0.1:51034 ip=127.0.0.1
+[2026-06-03 14:39:31] Connection closed from 127.0.0.1:51034
+[2026-06-03 14:39:36] Client connected from 127.0.0.1:51841
+[2026-06-03 14:39:36] No enabled device_metadata bindIp matched client endpoint=127.0.0.1:51841 ip=127.0.0.1
+[2026-06-03 14:39:36] Connection closed from 127.0.0.1:51841
+[2026-06-03 14:39:41] Client connected from 127.0.0.1:51845
+[2026-06-03 14:39:41] No enabled device_metadata bindIp matched client endpoint=127.0.0.1:51845 ip=127.0.0.1
+[2026-06-03 14:39:41] Connection closed from 127.0.0.1:51845
+[2026-06-03 14:39:49] Client connected from 127.0.0.1:50011
+[2026-06-03 14:39:49] Connected bindIp '127.0.0.1:50011' matched by endpoint mapped to deviceCode 220 deviceId='HT-AUTO-240' deviceType='HardnessTester'
+[2026-06-03 14:39:49] Connection closed from 127.0.0.1:50011
+[2026-06-03 14:39:49] HTTP upload success: status=200 cost=0ms truncated=0 body={"code":0,"message":"ok","data":{"seq":82,"duplicate":false,"missingDetected":false,"missingSeqList":[]}}
+[2026-06-03 14:39:49] upload_queue: upload success for device 220
+[2026-06-03 14:43:00] Client connected from 127.0.0.1:50011
+[2026-06-03 14:43:00] Connected bindIp '127.0.0.1:50011' matched by endpoint mapped to deviceCode 220 deviceId='HT-AUTO-240' deviceType='HardnessTester'
+[2026-06-03 14:43:00] Connection closed from 127.0.0.1:50011
+[2026-06-03 14:43:00] HTTP upload success: status=200 cost=1ms truncated=0 body={"code":0,"message":"ok","data":{"seq":83,"duplicate":false,"missingDetected":false,"missingSeqList":[]}}
+[2026-06-03 14:43:00] upload_queue: upload success for device 220
+[2026-06-03 14:43:57] Client connected from 127.0.0.1:61701
+[2026-06-03 14:43:57] No enabled device_metadata bindIp matched client endpoint=127.0.0.1:61701 ip=127.0.0.1
+[2026-06-03 14:43:57] Connection closed from 127.0.0.1:61701
+[2026-06-03 14:44:02] Client connected from 127.0.0.1:57683
+[2026-06-03 14:44:02] No enabled device_metadata bindIp matched client endpoint=127.0.0.1:57683 ip=127.0.0.1
+[2026-06-03 14:44:02] Connection closed from 127.0.0.1:57683
+[2026-06-03 16:42:08] HTTP upload transport failed: code=-7 curl=28 status=0 cost=5011ms error=Operation timed out after 5010 milliseconds with 0 bytes received
+[2026-06-03 16:42:08] upload_queue: upload failed for device 221 retry=1 status=0 error=Operation timed out after 5010 milliseconds with 0 bytes received
+[2026-06-03 16:42:13] HTTP upload success: status=200 cost=3ms truncated=0 body={"code":0,"message":"ok","data":{"seq":2,"duplicate":false,"missingDetected":false,"missingSeqList":[]}}
+[2026-06-03 16:42:13] upload_queue: upload success for device 221
+[2026-06-03 16:48:51] HTTP uploader initialized for MES: http://127.0.0.1:9000/mes/deviceData (mode=1)
+[2026-06-03 16:48:51] Database initialized: ./gateway.db
+[2026-06-03 16:48:51] Auth token TTL configured: 28800 seconds
+[2026-06-03 16:48:51] DB retention configured: device_events=30 days upload_records=180 days
+[2026-06-03 16:48:51] Retention cleanup for device_events: retain_days=30 cutoff=2026-05-04T16:48:51+08:00 deleted=0
+[2026-06-03 16:48:51] Retention cleanup for upload_records: retain_days=180 cutoff=2025-12-05T16:48:51+08:00 deleted=0
+[2026-06-03 16:48:51] Upload queue started
+[2026-06-03 16:48:51] Local backend HTTP API started on port 9000
+[2026-06-03 16:48:51] TCP server started, waiting for connections...
+[2026-06-03 16:49:21] MQTT connection lost: rc=19
+[2026-06-04 08:58:43] HTTP uploader initialized for MES: http://127.0.0.1:9000/mes/deviceData (mode=1)
+[2026-06-04 08:58:43] Database initialized: ./gateway.db
+[2026-06-04 08:58:43] Auth token TTL configured: 28800 seconds
+[2026-06-04 08:58:43] DB retention configured: device_events=30 days upload_records=180 days
+[2026-06-04 08:58:43] Retention cleanup for device_events: retain_days=30 cutoff=2026-05-05T08:58:43+08:00 deleted=0
+[2026-06-04 08:58:43] Retention cleanup for upload_records: retain_days=180 cutoff=2025-12-06T08:58:43+08:00 deleted=0
+[2026-06-04 08:58:43] Upload queue started
+[2026-06-04 08:58:43] Local backend HTTP API started on port 9000
+[2026-06-04 08:58:43] TCP server started, waiting for connections...
+[2026-06-04 08:59:13] MQTT connection lost: rc=19
+[2026-06-04 10:10:59] HTTP uploader initialized for MES: http://127.0.0.1:9000/mes/deviceData (mode=1)
+[2026-06-04 10:10:59] Database initialized: ./gateway.db
+[2026-06-04 10:10:59] Auth token TTL configured: 28800 seconds
+[2026-06-04 10:10:59] DB retention configured: device_events=30 days upload_records=180 days
+[2026-06-04 10:10:59] Retention cleanup for device_events: retain_days=30 cutoff=2026-05-05T10:10:59+08:00 deleted=0
+[2026-06-04 10:10:59] Retention cleanup for upload_records: retain_days=180 cutoff=2025-12-06T10:10:59+08:00 deleted=0
+[2026-06-04 10:10:59] Upload queue started
+[2026-06-04 10:10:59] Local backend HTTP API started on port 9000
+[2026-06-04 10:11:00] TCP server started, waiting for connections...
+[2026-06-04 10:11:29] MQTT connection lost: rc=19
+[2026-06-04 10:51:23] Client connected from 127.0.0.1:59374
+[2026-06-04 10:51:23] No enabled device_metadata bindIp matched client endpoint=127.0.0.1:59374 ip=127.0.0.1
+[2026-06-04 10:51:23] Connection closed from 127.0.0.1:59374
+[2026-06-04 10:51:28] Client connected from 127.0.0.1:51511
+[2026-06-04 10:51:28] No enabled device_metadata bindIp matched client endpoint=127.0.0.1:51511 ip=127.0.0.1
+[2026-06-04 10:51:28] Connection closed from 127.0.0.1:51511
+[2026-06-04 10:51:33] Client connected from 127.0.0.1:51520
+[2026-06-04 10:51:33] No enabled device_metadata bindIp matched client endpoint=127.0.0.1:51520 ip=127.0.0.1
+[2026-06-04 10:51:33] Connection closed from 127.0.0.1:51520
+[2026-06-04 10:51:38] Client connected from 127.0.0.1:49176
+[2026-06-04 10:51:38] No enabled device_metadata bindIp matched client endpoint=127.0.0.1:49176 ip=127.0.0.1
+[2026-06-04 10:51:38] Connection closed from 127.0.0.1:49176
+[2026-06-04 10:51:43] Client connected from 127.0.0.1:49179
+[2026-06-04 10:51:43] No enabled device_metadata bindIp matched client endpoint=127.0.0.1:49179 ip=127.0.0.1
+[2026-06-04 10:51:43] Connection closed from 127.0.0.1:49179
+[2026-06-04 10:51:50] Client connected from 127.0.0.1:50011
+[2026-06-04 10:51:50] Connected bindIp '127.0.0.1:50011' matched by endpoint mapped to deviceCode 220 deviceId='HT-AUTO-240' deviceType='HardnessTester'
+[2026-06-04 10:51:50] Connection closed from 127.0.0.1:50011
+[2026-06-04 10:51:50] HTTP upload success: status=200 cost=8ms truncated=0 body={"code":0,"message":"ok","data":{"seq":84,"duplicate":false,"missingDetected":false,"missingSeqList":[]}}
+[2026-06-04 10:51:50] upload_queue: upload success for device 220
+[2026-06-04 10:58:01] HTTP uploader initialized for MES: http://127.0.0.1:9000/mes/deviceData (mode=1)
+[2026-06-04 10:58:01] Database initialized: ./gateway.db
+[2026-06-04 10:58:01] Auth token TTL configured: 28800 seconds
+[2026-06-04 10:58:01] DB retention configured: device_events=30 days upload_records=180 days
+[2026-06-04 10:58:01] Retention cleanup for device_events: retain_days=30 cutoff=2026-05-05T10:58:01+08:00 deleted=0
+[2026-06-04 10:58:01] Retention cleanup for upload_records: retain_days=180 cutoff=2025-12-06T10:58:01+08:00 deleted=0
+[2026-06-04 10:58:01] Upload queue started
+[2026-06-04 10:58:01] Local backend HTTP API started on port 9000
+[2026-06-04 10:58:01] TCP server started, waiting for connections...
+[2026-06-04 10:58:31] MQTT connection lost: rc=19
+[2026-06-04 10:59:52] HTTP uploader initialized for MES: http://127.0.0.1:9000/mes/deviceData (mode=1)
+[2026-06-04 10:59:52] Database initialized: ./gateway.db
+[2026-06-04 10:59:52] Auth token TTL configured: 28800 seconds
+[2026-06-04 10:59:52] DB retention configured: device_events=30 days upload_records=180 days
+[2026-06-04 10:59:52] Retention cleanup for device_events: retain_days=30 cutoff=2026-05-05T10:59:52+08:00 deleted=0
+[2026-06-04 10:59:52] Retention cleanup for upload_records: retain_days=180 cutoff=2025-12-06T10:59:52+08:00 deleted=0
+[2026-06-04 10:59:52] Upload queue started
+[2026-06-04 10:59:52] Local backend HTTP API started on port 9000
+[2026-06-04 10:59:52] TCP server started, waiting for connections...
+[2026-06-04 11:00:22] MQTT connection lost: rc=19
+[2026-06-04 11:03:01] Client connected from 127.0.0.1:50011
+[2026-06-04 11:03:01] Connected bindIp '127.0.0.1:50011' matched by endpoint mapped to deviceCode 220 deviceId='HT-AUTO-240' deviceType='HardnessTester'
+[2026-06-04 11:03:01] Connection closed from 127.0.0.1:50011
+[2026-06-04 11:03:01] HTTP upload success: status=200 cost=6ms truncated=0 body={"code":0,"message":"ok","data":{"seq":85,"duplicate":false,"missingDetected":false,"missingSeqList":[]}}
+[2026-06-04 11:03:01] upload_queue: upload success for device 220

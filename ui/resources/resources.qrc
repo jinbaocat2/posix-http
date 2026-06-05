@@ -1,0 +1,14 @@
+<RCC>
+    <qresource prefix="/">
+        <file alias="styles/theme.qss">styles/theme.qss</file>
+        <file alias="icons/dashboard.svg">icons/dashboard.svg</file>
+        <file alias="icons/upload.svg">icons/upload.svg</file>
+        <file alias="icons/logs.svg">icons/logs.svg</file>
+        <file alias="icons/logout.svg">icons/logout.svg</file>
+        <file alias="icons/refresh.svg">icons/refresh.svg</file>
+        <file alias="icons/retry.svg">icons/retry.svg</file>
+        <file alias="icons/chevron.svg">icons/chevron.svg</file>
+        <file alias="icons/gateway.svg">icons/gateway.svg</file>
+        <file alias="icons/gateway.ico">icons/gateway.ico</file>
+    </qresource>
+</RCC>

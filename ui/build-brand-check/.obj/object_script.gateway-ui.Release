@@ -1,0 +1,14 @@
+.obj/apiclient.o
+.obj/backendsessioncontroller.o
+.obj/devicepage.o
+.obj/logspage.o
+.obj/main.o
+.obj/mainwindow.o
+.obj/recordspage.o
+.obj/qrc_resources.o
+.obj/moc_apiclient.o
+.obj/moc_backendsessioncontroller.o
+.obj/moc_devicepage.o
+.obj/moc_logspage.o
+.obj/moc_mainwindow.o
+.obj/moc_recordspage.o

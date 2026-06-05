@@ -1,0 +1,3 @@
+F:/work/liunxgateway/mlsgateway/gateway-http/posix-http/build/CMakeFiles/posix.dir
+F:/work/liunxgateway/mlsgateway/gateway-http/posix-http/build/CMakeFiles/edit_cache.dir
+F:/work/liunxgateway/mlsgateway/gateway-http/posix-http/build/CMakeFiles/rebuild_cache.dir

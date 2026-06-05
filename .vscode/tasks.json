@@ -1,0 +1,53 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "CMake配置",
+            "type": "shell",
+            "command": "cmake",
+            "args": [
+                "-S",
+                "${workspaceFolder}",
+                "-B",
+                "${workspaceFolder}/build",
+                "-G",
+                "MinGW Makefiles",
+                "-DCMAKE_BUILD_TYPE=Debug"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}",
+                "env": {
+                    "PATH": "F:\\Program Files\\msys2\\ucrt64\\bin;${env:PATH}",
+                    "MSYSTEM": "UCRT64"
+                }
+            },
+            "problemMatcher": ["$gcc"],
+            "group": "none",
+            "detail": "使用 MSYS2 UCRT64 环境进行 CMake 配置"
+        },
+        {
+            "label": "CMake编译",
+            "type": "shell",
+            "command": "cmake",
+            "args": [
+                "--build",
+                "${workspaceFolder}/build",
+                "-j4"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}",
+                "env": {
+                    "PATH": "F:\\Program Files\\msys2\\ucrt64\\bin;${env:PATH}",
+                    "MSYSTEM": "UCRT64"
+                }
+            },
+            "problemMatcher": ["$gcc"],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "detail": "使用 MSYS2 UCRT64 环境进行编译",
+            "dependsOn": ["CMake配置"]
+        }
+    ]
+}

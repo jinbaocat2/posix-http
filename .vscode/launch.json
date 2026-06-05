@@ -1,0 +1,22 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "调试多文件项目",
+            "type": "cppdbg",
+            "request": "launch",
+            "program": "${workspaceFolder}/bin/posix.exe",
+            "args": [],
+            "stopAtEntry": false,
+            "cwd": "${workspaceFolder}/bin",
+            "environment": [],
+            "externalConsole": true,
+            "MIMode": "gdb",
+            "setupCommands": [
+                { "description": "启用gdb整齐打印", "text": "-enable-pretty-printing", "ignoreFailures": true }
+            ],
+            "preLaunchTask": "CMake编译",
+            "miDebuggerPath": "F:\\Program Files\\msys2\\ucrt64\\bin\\gdb.exe"
+        }
+    ]
+}
